@@ -1,0 +1,92 @@
+.maincomponent{ 
+    text-align:center;
+background-color:skyblue;
+display:flex;}
+.boxcls{ display:flex;  
+border:5px solid rebeccapurple;}
+
+.box{ 
+    width:180px;
+    height:180px;
+    font-size:7em;}
+
+
+#box1{background-color:yellowgreen;transition:width 3s;}
+#box2{background-color:olivedrab;transition:width 3s;}
+#box3{background-color:burlywood;transition:width 3s;}
+#box4{background-color:pink;transition:width 3s;}
+#box5{background-color:orange; transition: width 3s; }
+#box5:hover{background-color:orchid;width:400px;height:500px;}
+#box1:hover{background-color:oldlace;width:400px;height:500px;}
+#box2:hover{background-color: antiquewhite;width:400px;height:500px;}
+#box3:hover{background-color: beige;width:400px;height:500px;}
+#box4:hover{background-color: bisque;width:400px;height:500px}
+
+.newboxcls{   
+    text-align: center; 
+    background-color: rosybrown;}
+    .newboxcls{
+        
+        border:4px solid lavender;}
+.newbox{ 
+    width: 150px;
+    height: 150px;
+    font-size:5em;
+    transition: 4s;}
+
+    
+
+
+
+#b1{background-color:peachpuff;transition: width 4s;}  
+#b2{background-color: palevioletred;transition: width 4s;}
+#b3{background-color: goldenrod;transition:width 4s;}
+#b4{background-color: peru;transition:width 4s;}
+#b5{background-color: plum;transition:width 4s;}
+#b1:hover{background-color:greenyellow ;width:500px;height:500px;}
+#b2:hover{background-color:light pink;width:500px;height:500px;}
+#b3:hover{background-color:lightsalmon;width:500px;height:500px;}
+#b4:hover{background-color:beige ;width:500px;height:500px;}
+#b5:hover{background-color: bisque;width:500px;height:500px;} 
+
+.newrotate{ 
+    width:100px;
+    height:100px;
+    border-radius:16px;
+    background-color: brown; 
+    transition:width 2s,height 2s,transform 2s;}
+ 
+#newrotate:hover{ 
+    width:400px;
+    height:400px;
+    background-color: red;
+    transform:rotate(180deg);
+}
+ .scrolltext{
+    font-family:'Lucida Sans';
+    font-size:25px;
+    width:100%;
+    color:crimson;
+    overflow:hidden;
+    box-sizing: border-box;
+    border:2px solid red;
+    white-space:nowrap;
+    background-color: cadetblue;
+}
+
+
+.scrolltext span{ 
+    display:inline-block;
+    padding-left:100%;
+    animation-name: scroll-right-left;
+    animation-duration:20s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;}
+
+@keyframes scroll-right-left{
+    from{transform:translatex(100%) ;}
+    to{transform: translateX(-100%);}
+}
+
+ 
+

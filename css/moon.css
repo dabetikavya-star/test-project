@@ -1,0 +1,50 @@
+body{ 
+    background-color:black;
+    margin:0%;
+    height:100vh;
+    overflow:hidden;
+    text-align: center;}
+.moon{ 
+    width:150px;
+    height:150px;
+    background-color: white;
+    top:100px;
+    left:80%;
+    position:absolute;
+    border-radius: 60%;
+    box-shadow:0 0 40px 15px darkgrey;
+    animation-name:shadow-ani;
+    animation-duration:4s;
+    animation-timing-function:ease-in-out;
+    animation-iteration-count:infinite;
+    animation-direction:alternate;}
+
+    @keyframes shadow-ani{
+        from{box-shadow:0 0 15PX 9PX white;}
+        to{box-shadow :0 0 60px 25px white;}}
+    .star{
+        width:15px;
+        height:15px;
+        background-color:white;
+        position:absolute;
+        border-radius:60%;
+        box-shadow:0 0 15px 6px white;
+        animation-name: star;
+        animation-duration: 4s;
+        animation-timing-function:ease-in-out ;
+       animation-iteration-count: infinite;
+       animation-direction: alternate;}
+     
+    #s1{  
+        top:100px;
+        left:70%;
+        updatemove(coords){this mouse coords=coords};
+        updatemove(deltas){this mouse move=deltas}
+     }
+    
+      #s2 {
+        top:100px;
+        left:80%;
+        updatemove(coords){this mouse coords=coords};
+        updatemove(coords){this mouse coords=coords};
+      } 
